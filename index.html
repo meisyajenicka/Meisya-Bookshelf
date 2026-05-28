@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <title>📖 Meisya's Bookshelf | Rak Buku Digital</title>
+  
+  <!-- ========== PANGGIL CSS (style.css) ========== -->
+  <link rel="stylesheet" href="style.css">
+  
+</head>
+<body>
+
+  <!-- Tombol dark/light mode -->
+  <div class="mode-toggle">
+    <button id="darkModeToggle" class="mode-btn">🌙 Mode Malam</button>
+  </div>
+
+  <div class="container">
+    <header class="hero">
+      <h1>📖 Meisya's Bookshelf 🍂</h1>
+      <div class="time-greeting">
+        <span id="greetingText">📖 Selamat membaca, Meisya</span>
+        <span id="liveClock">--:--:--</span>
+      </div>
+      <p>“Setiap buku adalah petualangan baru — temukan duniamu di sini.”</p>
+    </header>
+
+    <div class="bookshelf">
+      <!-- KARTU 1: BIODATA -->
+      <div class="card">
+        <h2>📖 Tentang Meisya</h2>
+        <div class="bio-panel" id="bioPanel">
+          <div id="bioDisplay">🌿 <em>Klik tombol untuk membaca profil Meisya ...</em></div>
+        </div>
+        <div class="btn-group-dua">
+          <button id="revealBioBtn" class="btn">📜 Tampilkan Biodata</button>
+          <button id="hideBioBtn" class="btn">🙈 Sembunyikan Biodata</button>
+        </div>
+      </div>
+
+      <!-- KARTU 2: MOOD & PROGRESS -->
+      <div class="card">
+        <h2>🎨 Mood & Progress Baca</h2>
+        <div class="demo-card" id="moodCard">
+          <div id="moodText">📖 "Membaca adalah mimpi dengan mata terbuka"</div>
+        </div>
+        <div class="mood-group">
+          <button id="bgMoodBtn" class="btn mood-btn">🖌️ Ganti Latar</button>
+          <button id="textMoodBtn" class="btn mood-btn">✍️ Ganti Warna Teks</button>
+          <button id="resetMoodBtn" class="btn mood-btn">🔄 Reset Suasana</button>
+        </div>
+
+        <div class="progress-area">
+          <div class="progress-stats">
+            <span>📚 Buku Selesai Dibaca</span>
+            <span class="book-count" id="bookCount">0</span>
+          </div>
+          <div class="progress-bar-container">
+            <div class="progress-fill" id="progressFill"></div>
+          </div>
+          <div class="progress-buttons">
+            <button id="incrementBook" class="btn small-btn">✅ +1 Selesai</button>
+            <button id="resetBookProgress" class="btn small-btn">🔄 Reset</button>
+          </div>
+          <p style="font-size:0.7rem; margin-top:0.5rem;">🎯 Target tahun ini: 45 buku</p>
+        </div>
+      </div>
+
+      <!-- KARTU 3: WISHLIST BUKU -->
+      <div class="card">
+        <h2>📝 Wishlist Buku</h2>
+        <div class="input-row">
+          <input type="text" id="bookInput" class="book-input" placeholder="Judul buku favoritmu" autocomplete="off">
+          <button id="addBookBtn" class="btn">✨ Tambahkan ke Rak</button>
+        </div>
+        <div class="wishlist-box">
+          <ul id="wishlistUl">
+            <li class="empty-wishlist">📭 Rak masih kosong. Yuk isi buku impian!</li>
+          </ul>
+        </div>
+        <p style="font-size:0.7rem; margin-top:0.6rem;">💡 klik ❌ untuk hapus dari wishlist</p>
+      </div>
+    </div>
+
+    <footer>
+      🕯️ “Halaman buku adalah pelukan hangat untuk jiwa” — Meisya's Bookshelf | Wishlist · Progress Baca · Jam Digital
+    </footer>
+  </div>
+
+  <!-- ========== PANGGIL JAVASCRIPT (script.js) ========== -->
+  <script src="script.js"></script>
+  
+</body>
+</html>
